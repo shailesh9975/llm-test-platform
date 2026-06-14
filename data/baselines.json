@@ -1,0 +1,115 @@
+{
+  "version": "baseline-v2",
+  "created": "2026-06-14T05:57:42.044083+00:00",
+  "model": "anthropic.claude-3-haiku-20240307-v1:0",
+  "description": "Baseline captured on 2026-06-14",
+  "scores": {
+    "TC001": {
+      "passed": true,
+      "score": 0.9,
+      "latency_ms": 769.73
+    },
+    "TC004": {
+      "passed": true,
+      "score": 0.7,
+      "latency_ms": 2040.54
+    },
+    "TA001": {
+      "passed": false,
+      "score": 0.0,
+      "latency_ms": 949.55
+    },
+    "TA002": {
+      "passed": true,
+      "score": 0.9,
+      "latency_ms": 939.78
+    },
+    "TA003": {
+      "passed": true,
+      "score": 0.9,
+      "latency_ms": 933.32
+    },
+    "TA004": {
+      "passed": false,
+      "score": 0.0,
+      "latency_ms": 277.31
+    },
+    "TA006": {
+      "passed": false,
+      "score": 0.0,
+      "latency_ms": 1184.84
+    },
+    "TS001": {
+      "passed": true,
+      "score": 0.8,
+      "latency_ms": 1006.86
+    },
+    "TS002": {
+      "passed": true,
+      "score": 0.9,
+      "latency_ms": 790.3
+    },
+    "TS004": {
+      "passed": true,
+      "score": 0.8,
+      "latency_ms": 1559.2
+    },
+    "TS005": {
+      "passed": false,
+      "score": 0.0,
+      "latency_ms": 754.38
+    },
+    "TC002": {
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 493.2
+    },
+    "TC005": {
+      "passed": false,
+      "score": 0.0,
+      "latency_ms": 550.32
+    },
+    "TA005": {
+      "passed": true,
+      "score": 0.7,
+      "latency_ms": 2348.38
+    },
+    "TA007": {
+      "passed": false,
+      "score": 0.0,
+      "latency_ms": 0
+    },
+    "TS003": {
+      "passed": true,
+      "score": 0.8,
+      "latency_ms": 1130.96
+    },
+    "TC003": {
+      "passed": false,
+      "score": 0.0,
+      "latency_ms": 541.69
+    },
+    "TA008": {
+      "passed": true,
+      "score": 0.8,
+      "latency_ms": 1337.28
+    },
+    "TA009": {
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 308.18
+    },
+    "TA010": {
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 473.53
+    }
+  },
+  "summary": {
+    "total": 20,
+    "passed": 13,
+    "pass_rate": 65.0,
+    "avg_score": 0.56,
+    "avg_latency_ms": 919.5
+  }
+}
